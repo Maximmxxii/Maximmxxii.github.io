@@ -60,7 +60,17 @@ section {
   border-radius: 10px;
   text-align: left;
   z-index: 99;
-  display: none;
+  /* visibility (not display) so the menu can fade in and out */
+  visibility: hidden;
+  opacity: 0;
+  transform: translateX(-12px);
+  transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s;
+}
+
+.inicio .contenido-seccion header nav.abierto {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
 }
 
 .inicio .contenido-seccion header nav a {
