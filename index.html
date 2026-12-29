@@ -1,202 +1,153 @@
 <!DOCTYPE html>
 <html lang="es">
 
-<head> <!-- La etiqueta <head> contiene metadatos (datos sobre datos) y enlaces a scripts y hojas de estilo -->
+<head>
   <meta charset="UTF-8" />
-  <!-- Esta etiqueta define el conjunto de caracteres que se debe usar para el documento HTML. UTF-8 cubre casi todos los caracteres y símbolos del mundo -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- Esta etiqueta hace que tu sitio web sea responsive. Establece el ancho de la ventana de visualización al ancho del dispositivo y establece el nivel de zoom inicial cuando se carga la página -->
+  <title>Diego Reyes | Desarrollador Backend y Soporte TI</title>
+  <meta name="description" content="Desarrollador backend con experiencia en soporte TI e infraestructura. Laravel, Node.js, Python, MySQL y PostgreSQL. Cali, Colombia." />
+  <meta property="og:title" content="Diego Reyes | Desarrollador Backend y Soporte TI" />
+  <meta property="og:description" content="Desarrollador backend con experiencia en soporte TI e infraestructura. Laravel, Node.js, Python, MySQL y PostgreSQL. Cali, Colombia." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://maximmxxii.github.io/" />
+  <meta property="og:image" content="https://maximmxxii.github.io/img/foto.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@300;400;600;700&display=swap" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <!-- Esta etiqueta enlaza a la hoja de estilo de Font Awesome, una biblioteca de iconos. La hoja de estilo se carga desde un CDN (Content Delivery Network). Los atributos 'integrity', 'crossorigin' y 'referrerpolicy' se utilizan para la seguridad y la privacidad -->
   <link rel="stylesheet" href="estilo.css" />
-  <title>Curriculum Vitae Diego Reyes</title>
-  <!-- Esta etiqueta enlaza a tu hoja de estilo personalizada, 'estilo.css'. Esto aplica los estilos definidos en 'estilo.css' a tu página HTML -->
 </head>
 
 <body>
-  <!-- SECCION INICIO-->
-  <section class="inicio" id="inicio"> <!-- Esta línea crea una sección HTML con la clase "inicio" y el id "inicio" -->
+  <!-- SECCION INICIO -->
+  <section class="inicio" id="inicio">
     <div class="contenido-seccion">
-      <!-- Esta línea crea un div HTML con la clase "contenido-seccion" que contiene el contenido de la sección -->
       <header>
-        <div class="nav-bar" onclick="mostrarOcultarMenu()">
-          <!-- Esta línea crea un div HTML con la clase "nav-bar" que tiene un evento onclick que llama a la función mostrarOcultarMenu() -->
+        <button type="button" class="nav-bar" aria-label="Abrir menú" onclick="mostrarOcultarMenu()">
           <i class="fa-solid fa-bars"></i>
-          <!-- Esta línea crea un elemento i HTML con las clases "fa-solid" y "fa-bars" que muestra un icono de barras usando la fuente Font Awesome -->
-        </div>
+        </button>
         <nav id="nav" class="nav">
-          <!-- Esta línea crea un elemento nav HTML con el id "nav" y la clase "nav" que contiene el menú de navegación de la página -->
           <a href="#inicio">Inicio</a>
-          <!-- Esta línea crea un elemento a HTML con el atributo href que apunta al id "inicio" y el texto "Inicio" que muestra un enlace a la sección de inicio -->
-          <a href="#sobremi">Sobre Mí</a>
-          <!-- Esta línea crea un elemento a HTML con el atributo href que apunta al id "sobremi" y el texto "Sobre Mí" que muestra un enlace a la sección de sobre mí -->
+          <a href="#sobremi">Sobre mí</a>
           <a href="#habilidades">Habilidades</a>
-          <!-- Esta línea crea un elemento a HTML con el atributo href que apunta al id "habilidades" y el texto "Habilidades" que muestra un enlace a la sección de habilidades -->
           <a href="#proyectos">Proyectos</a>
           <a href="#resumen">Resumen</a>
-          <!-- Esta línea crea un elemento a HTML con el atributo href que apunta al id "resumen" y el texto "Resumen" que muestra un enlace a la sección de resumen -->
           <a href="#contacto">Contacto</a>
-          <!-- Esta línea crea un elemento a HTML con el atributo href que apunta al id "contacto" y el texto "Contacto" que muestra un enlace a la sección de contacto -->
         </nav>
         <div class="logo">D<span class="color">R</span></div>
-        <!-- Esta línea crea un div HTML con la clase "logo" que contiene el texto "D" y un elemento span HTML con la clase "color" que contiene el texto "R" que muestra el logo de la página -->
       </header>
       <div class="info">
         <h1>DIEGO REYES</h1>
-        <h2>Desarrollador Web Full Stack & Automatización IA</h2>
+        <h2>Desarrollador Backend · Soporte TI e Infraestructura</h2>
         <div class="redes-sociales">
-          <a href="https://twitter.com/maximmiv" target="_blank"><i class="fa-brands fa-twitter"></i></a>
-          <!-- Enlace a Twitter con el icono de Twitter -->
-          <a href="https://www.linkedin.com/in/diego-fernando-reyes-bola%C3%B1os-b1214865/" target="_blank"><i
-              class="fa-brands fa-linkedin"></i></a> <!-- Enlace a LinkedIn con el icono de LinkedIn -->
-          <a href="https://www.facebook.com/Diego.Fdo.Reyes" target="_blank"><i class="fa-brands fa-facebook"></i></a>
-          <!-- Enlace a Facebook con el icono de Facebook -->
-          <a href="https://github.com/Maximmxxii" target="_blank"><i class="fa-brands fa-github"></i></a>
-          <!-- Enlace a Github con el icono de Github -->
+          <a href="https://www.linkedin.com/in/diego-fernando-reyes-bola%C3%B1os-b1214865/" target="_blank" rel="noopener" aria-label="LinkedIn de Diego Reyes"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com/Maximmxxii" target="_blank" rel="noopener" aria-label="GitHub de Diego Reyes"><i class="fa-brands fa-github"></i></a>
         </div>
       </div>
-      <div class="foto"> <!-- Inicio del contenedor div con la clase 'foto' -->
-        <img src="img/foto.png" alt="" /> <!-- Imagen dentro del contenedor div -->
-      </div> <!-- Fin del contenedor div -->
+      <div class="foto">
+        <img src="img/foto.jpg" width="640" height="640" alt="Foto de Diego Reyes" />
+      </div>
     </div>
   </section>
 
   <!-- SECCION SOBRE MI -->
-  <section class="sobremi" id="sobremi"> <!-- Inicio de la sección "Sobre Mi" -->
-    <div class="contenido-seccion"> <!-- Inicio del contenedor de la sección -->
-      <h2 class="titulo-seccion">Sobre Mi</h2> <!-- Título de la sección -->
-      <h3>Detalles personales</h3> <!-- Subtítulo de la sección -->
+  <section class="sobremi" id="sobremi">
+    <div class="contenido-seccion">
+      <h2 class="titulo-seccion">Sobre mí</h2>
+      <h3>Perfil profesional</h3>
 
-      <p class="especial"> <!-- Párrafo especial con detalles de la persona -->
-        Se dedica a desarrollar e implemetar soluciones a las necesidades de la
-        sociedad en el ambito digital
+      <p class="especial">
+        Construyo sistemas a medida y cuido los servidores donde corren.
       </p>
-      <p> <!-- Párrafo con detalles adicionales sobre la persona -->
-        Diego es un profesional altamente calificado y experimentado. Tiene una amplia formación académica y ha recibido
-        capacitación en los últimos avances tecnológicos. Esto le permite brindar un de alta calidad a sus clientes.
-        Él, es también un excelente comunicador. Es capaz de explicar de forma clara y concisa conceptos técnicos
-        complejos. Esto le permite establecer relaciones solidas con sus clientes y ayudarlos a comprender las
-        soluciones que les ofrece. Es hábil para la resolución de problemas y a su vez un excelente orador, con fluidez
-        al hablar.
+      <p>
+        Soy desarrollador backend con experiencia en soporte TI nivel 1 y 2 e infraestructura. Construyo APIs y sistemas con Laravel, Node.js y Python sobre MySQL y PostgreSQL. También trabajo el frontend con React cuando el proyecto lo pide. Desde el soporte aprendí a atender usuarios, manejar tickets y cuidar servidores en uso. Por eso entrego sistemas con despliegue, respaldos y monitoreo, y documento lo que hago para que otra persona pueda retomarlo.
       </p>
-      <div class="fila"> <!-- Inicio de la fila para los detalles de la persona -->
-        <div class="col"> <!-- Inicio de la columna para el perfil de la persona -->
-          <i class="fa-solid fa-user"></i> <!-- Icono del perfil -->
-          <span class="titulo-detalle">Perfil</span> <!-- Título del detalle del perfil -->
-          <p> <!-- Párrafo con detalles del perfil de la persona -->
-            Diego Fernando es un técnico informático con una amplia experiencia en diversos campos.
-            Tiene conocimientos en instalación de circuitos eléctrico residencial, mantenimiento preventivo y correctivo
-            de equipos de cómputo e impresoras, administración y configuración de routers, switches y Access point,
-            conocimiento en cableado estructurado y Backbone, fusión y empalme de fibra óptica, conocimiento en la
-            ofimática de office, administración de servidores Linux y Windows,
-          </p>
-        </div> <!-- Fin de la columna para el perfil de la persona -->
-        <div class="col"> <!-- Inicio de la columna para la ubicación de la persona -->
-          <i class="fa-solid fa-location-dot"></i> <!-- Icono de la ubicación -->
-          <span class="titulo-detalle">Ubicación</span> <!-- Título del detalle de la ubicación -->
-          <p> <!-- Párrafo con detalles de la ubicación de la persona -->
-            Diego se encuentra ubicado en la ciudad de Santiago de Cali. Aunque toda su vida la vivio en San Andres
-            Islas junto a sus padres (caleños regionalizados en san andres). Vivio tambien en el distrito Capital,
-            Bogotá mientras realizaba sus estudios en la Univeridad Nacional de Colombia.
-          </p>
-        </div> <!-- Fin de la columna para la ubicación de la persona -->
-        <div class="col"> <!-- Inicio de la columna para los intereses de la persona -->
-          <i class="fa-solid fa-flag"></i> <!-- Icono de los intereses -->
-          <span class="titulo-detalle">Intereses</span> <!-- Título del detalle de la Intereses -->
+      <div class="fila">
+        <div class="col">
+          <i class="fa-solid fa-code"></i>
+          <span class="titulo-detalle">Desarrollo</span>
           <p>
-            Apasionado por la tecnología, automatización con IA, desarrollo de productos SaaS y el
-            emprendimiento tech en LATAM. Construye soluciones web completas: desde sistemas B2B con
-            facturación DIAN hasta chatbots WhatsApp y buscadores SaaS. Cinéfilo por convicción,
-            devorador de libros de tecnología y negocios.
+            Laravel 11, Node.js, Express, FastAPI y APIs REST. PHP, JavaScript, TypeScript, Python y SQL. React, Next.js y Tailwind CSS en el frontend.
+          </p>
+        </div>
+        <div class="col">
+          <i class="fa-solid fa-server"></i>
+          <span class="titulo-detalle">Infraestructura</span>
+          <p>
+            Windows Server, Active Directory, Linux, Docker y Proxmox. FortiGate, VPN, Zabbix y verificación de respaldos. Documentación ISO 27001.
+          </p>
+        </div>
+        <div class="col">
+          <i class="fa-solid fa-location-dot"></i>
+          <span class="titulo-detalle">Ubicación</span>
+          <p>
+            Cali, Colombia. Disponible para trabajo remoto en horario de Latinoamérica y Estados Unidos. Español nativo e inglés B2.
           </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!--SECCION HABILIDADES-->
+  <!-- SECCION HABILIDADES -->
   <section class="habilidades" id="habilidades">
     <div class="contenido-seccion">
       <h2 class="titulo-seccion">Mis habilidades</h2>
       <ul class="habilidades-lista">
-        <li><a href="paginahtml.html" target="_blank"><img src="img/html.png" alt="HTML" class="habilidades-img"></a>
-          <div class="habilidades-info">
-            <h1>HTML5</h1>
-          </div>
-        </li>
-        <li><a href="paginahtml.html" target="_blank"><img src="img/css3.png" alt="CSS3" class="habilidades-img"></a>
-          <div class="habilidades-info">
-            <h1>CSS3</h1>
-          </div>
-        </li>
-        <li><a href="paginahtml.html" target="_blank"><img src="img/js.png" alt="JavaScript"
-              class="habilidades-img"></a>
-          <div class="habilidades-info">
-            <h1>JAVASCRIPT</h1>
-          </div>
-        </li>
-        <li><a href="paginapython.html" target="_blank"><img src="img/python.png" alt="Python"
-              class="habilidades-img"></a>
-          <div class="habilidades-info">
-            <h1>PYTHON</h1>
-          </div>
+        <li>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" alt="Laravel" class="habilidades-img" loading="lazy" />
+          <div class="habilidades-info"><h3>Laravel</h3></div>
         </li>
         <li>
-          <a href="#" target="_blank">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" class="habilidades-img">
-          </a>
-          <div class="habilidades-info"><h1>REACT</h1></div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" class="habilidades-img" loading="lazy" />
+          <div class="habilidades-info"><h3>PHP</h3></div>
         </li>
         <li>
-          <a href="#" target="_blank">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" class="habilidades-img">
-          </a>
-          <div class="habilidades-info"><h1>PHP</h1></div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" class="habilidades-img" loading="lazy" />
+          <div class="habilidades-info"><h3>Node.js</h3></div>
         </li>
         <li>
-          <a href="#" target="_blank">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" class="habilidades-img">
-          </a>
-          <div class="habilidades-info"><h1>LINUX</h1></div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="habilidades-img" loading="lazy" />
+          <div class="habilidades-info"><h3>Python</h3></div>
         </li>
         <li>
-          <a href="#" target="_blank">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="habilidades-img">
-          </a>
-          <div class="habilidades-info"><h1>GIT</h1></div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="habilidades-img" loading="lazy" />
+          <div class="habilidades-info"><h3>JavaScript</h3></div>
         </li>
         <li>
-          <a href="#" target="_blank">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" class="habilidades-img">
-          </a>
-          <div class="habilidades-info"><h1>MYSQL</h1></div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" class="habilidades-img" loading="lazy" />
+          <div class="habilidades-info"><h3>TypeScript</h3></div>
         </li>
         <li>
-          <a href="#" target="_blank">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" class="habilidades-img">
-          </a>
-          <div class="habilidades-info"><h1>DOCKER</h1></div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" class="habilidades-img" loading="lazy" />
+          <div class="habilidades-info"><h3>React</h3></div>
         </li>
         <li>
-          <a href="#" target="_blank">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" alt="WordPress" class="habilidades-img">
-          </a>
-          <div class="habilidades-info"><h1>WORDPRESS</h1></div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" class="habilidades-img" loading="lazy" />
+          <div class="habilidades-info"><h3>MySQL</h3></div>
         </li>
         <li>
-          <a href="https://n8n.io" target="_blank">
-            <img src="https://cdn.simpleicons.org/n8n/white"
-                 alt="n8n" class="habilidades-img">
-          </a>
-          <div class="habilidades-info"><h1>N8N</h1></div>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" class="habilidades-img" loading="lazy" />
+          <div class="habilidades-info"><h3>PostgreSQL</h3></div>
+        </li>
+        <li>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" class="habilidades-img" loading="lazy" />
+          <div class="habilidades-info"><h3>Docker</h3></div>
+        </li>
+        <li>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" class="habilidades-img" loading="lazy" />
+          <div class="habilidades-info"><h3>Linux</h3></div>
+        </li>
+        <li>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="habilidades-img" loading="lazy" />
+          <div class="habilidades-info"><h3>Git</h3></div>
         </li>
       </ul>
     </div>
   </section>
 
-  <!--SECCION PROYECTOS-->
+  <!-- SECCION PROYECTOS -->
   <section class="proyectos" id="proyectos">
     <div class="contenido-seccion">
       <h2 class="titulo-seccion">Proyectos</h2>
@@ -204,37 +155,11 @@
 
         <div class="proyecto-card">
           <div class="proyecto-card-header">
-            <div class="proyecto-icono"><i class="fa-solid fa-store"></i></div>
-          </div>
-          <div class="proyecto-card-body">
-            <h3 class="proyecto-nombre">santacocoa.com</h3>
-            <p class="proyecto-desc">Sitio WordPress con tema custom PHP para cafetería en Cali. Responsive, Formspree, mapas embebidos.</p>
-          </div>
-          <div class="proyecto-card-footer">
-            <a href="https://santacocoa.com" target="_blank" class="proyecto-link">Ver sitio <i class="fa-solid fa-arrow-right"></i></a>
-          </div>
-        </div>
-
-        <div class="proyecto-card">
-          <div class="proyecto-card-header">
-            <div class="proyecto-icono"><i class="fa-solid fa-cake-candles"></i></div>
-          </div>
-          <div class="proyecto-card-body">
-            <h3 class="proyecto-nombre">benditopastel.shop</h3>
-            <p class="proyecto-desc">Sitio web para pastelería artesanal en Cali. Diseño responsive, galería de productos, formulario de contacto.</p>
-          </div>
-          <div class="proyecto-card-footer">
-            <a href="https://benditopastel.shop" target="_blank" class="proyecto-link">Ver sitio <i class="fa-solid fa-arrow-right"></i></a>
-          </div>
-        </div>
-
-        <div class="proyecto-card">
-          <div class="proyecto-card-header">
             <div class="proyecto-icono"><i class="fa-solid fa-magnifying-glass"></i></div>
           </div>
           <div class="proyecto-card-body">
-            <h3 class="proyecto-nombre">SearchCOP.co</h3>
-            <p class="proyecto-desc">SaaS buscador de contratos públicos SECOP II Colombia. React 19 + Vite + Supabase. Modelo freemium.</p>
+            <h3 class="proyecto-nombre">SearchCOP</h3>
+            <p class="proyecto-desc">Buscador de procesos de contratación pública para contratistas. Next.js y Supabase (PostgreSQL). Lo mostré a un contratista real y ajusté los filtros con sus comentarios.</p>
           </div>
           <div class="proyecto-card-footer">
             <span class="proyecto-badge">En desarrollo</span>
@@ -243,11 +168,24 @@
 
         <div class="proyecto-card">
           <div class="proyecto-card-header">
-            <div class="proyecto-icono"><i class="fa-solid fa-boxes-stacking"></i></div>
+            <div class="proyecto-icono"><i class="fa-solid fa-warehouse"></i></div>
           </div>
           <div class="proyecto-card-body">
-            <h3 class="proyecto-nombre">Distribuidora B2B</h3>
-            <p class="proyecto-desc">Sistema de ventas y facturación electrónica DIAN. Laravel 11, MySQL, portal cliente, integración SIIGO.</p>
+            <h3 class="proyecto-nombre">Plataforma B2B para distribuidora</h3>
+            <p class="proyecto-desc">Sistema multiempresa de pedidos e inventario, con control de stock por cliente. Laravel 11, React y MySQL.</p>
+          </div>
+          <div class="proyecto-card-footer">
+            <span class="proyecto-badge">Proyecto privado</span>
+          </div>
+        </div>
+
+        <div class="proyecto-card">
+          <div class="proyecto-card-header">
+            <div class="proyecto-icono"><i class="fa-solid fa-file-lines"></i></div>
+          </div>
+          <div class="proyecto-card-body">
+            <h3 class="proyecto-nombre">CuentaBot</h3>
+            <p class="proyecto-desc">Genera informes contractuales en el formato oficial de la entidad a partir de plantillas de Word. Python, con 15 pruebas automatizadas.</p>
           </div>
           <div class="proyecto-card-footer">
             <span class="proyecto-badge">Proyecto privado</span>
@@ -260,10 +198,49 @@
           </div>
           <div class="proyecto-card-body">
             <h3 class="proyecto-nombre">AlphaHunter</h3>
-            <p class="proyecto-desc">Plataforma de análisis financiero con ML. Python + FastAPI + Streamlit + Alpaca Paper Trading.</p>
+            <p class="proyecto-desc">Bot de trading algorítmico de 11 módulos en modo de práctica: datos de mercado, indicadores, gestión de riesgo y ejecución. Python, FastAPI y Docker.</p>
           </div>
           <div class="proyecto-card-footer">
             <span class="proyecto-badge">Proyecto privado</span>
+          </div>
+        </div>
+
+        <div class="proyecto-card">
+          <div class="proyecto-card-header">
+            <div class="proyecto-icono"><i class="fa-solid fa-comments"></i></div>
+          </div>
+          <div class="proyecto-card-body">
+            <h3 class="proyecto-nombre">Chatbots para pymes</h3>
+            <p class="proyecto-desc">Flujos de atención por WhatsApp con memoria, paso a un asesor humano y registro en base de datos. n8n y PostgreSQL.</p>
+          </div>
+          <div class="proyecto-card-footer">
+            <a href="https://drtech.online" target="_blank" rel="noopener" class="proyecto-link">Ver DFR Tech Solutions <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="proyecto-card">
+          <div class="proyecto-card-header">
+            <div class="proyecto-icono"><i class="fa-solid fa-store"></i></div>
+          </div>
+          <div class="proyecto-card-body">
+            <h3 class="proyecto-nombre">Santa Cocoa</h3>
+            <p class="proyecto-desc">Sitio web para una cafetería de Cali. WordPress con tema propio en PHP.</p>
+          </div>
+          <div class="proyecto-card-footer">
+            <a href="https://santacocoa.com" target="_blank" rel="noopener" class="proyecto-link">Ver sitio <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="proyecto-card">
+          <div class="proyecto-card-header">
+            <div class="proyecto-icono"><i class="fa-solid fa-cake-candles"></i></div>
+          </div>
+          <div class="proyecto-card-body">
+            <h3 class="proyecto-nombre">Bendito Pastel</h3>
+            <p class="proyecto-desc">Sitio web para una repostería artesanal, con catálogo y galería de productos.</p>
+          </div>
+          <div class="proyecto-card-footer">
+            <a href="https://benditopastel.online" target="_blank" rel="noopener" class="proyecto-link">Ver sitio <i class="fa-solid fa-arrow-right"></i></a>
           </div>
         </div>
 
@@ -271,67 +248,72 @@
     </div>
   </section>
 
-  <!--SECCION RESUMEN-->
+  <!-- SECCION RESUMEN -->
   <section class="resumen" id="resumen">
     <div class="contenido-seccion">
       <h2 class="titulo-seccion">Resumen</h2>
-      <h3>Mi preparacion y experiencia</h3>
+      <h3>Mi formación y experiencia</h3>
       <div class="info">
         <div class="col">
-          <span class="titulo">Educacion</span>
+          <span class="titulo">Educación</span>
           <div class="timeline">
             <div class="timeline-item">
-              <div class="timeline-date">2026 &mdash; Actual</div>
-              <h4 class="timeline-title">Ingeniería de Sistemas (En curso)</h4>
-              <p class="timeline-org">UNIMINUTO</p>
-              <p class="timeline-desc">Formación profesional en ingeniería de sistemas con énfasis en desarrollo de software, bases de datos, redes y arquitectura de soluciones tecnológicas. Modalidad virtual.</p>
+              <div class="timeline-date">2023</div>
+              <h4 class="timeline-title">Tecnólogo en Implementación de Infraestructura de TIC</h4>
+              <p class="timeline-org">SENA</p>
+              <p class="timeline-desc">Redes, cableado estructurado, centros de datos, fibra óptica y CCTV.</p>
             </div>
             <div class="timeline-item">
               <div class="timeline-date">2022</div>
-              <h4 class="timeline-title">Diplomado en Desarrollo Web</h4>
-              <p class="timeline-org">Universidad de Caldas</p>
-              <p class="timeline-desc">Diplomado en desarrollo de software, metodologías SCRUM, buenas prácticas de programación. Python, JAVA, C#, AngularJS, MongoDB.</p>
+              <h4 class="timeline-title">Diplomado en Habilidades en Programación</h4>
+              <p class="timeline-org">Universidad de Caldas, Misión TIC 2022</p>
+              <p class="timeline-desc">Énfasis en aplicaciones web. 800 horas.</p>
             </div>
             <div class="timeline-item">
-              <div class="timeline-date">2021 &mdash; 2023</div>
-              <h4 class="timeline-title">Tecnólogo en TIC's</h4>
+              <div class="timeline-date">2012</div>
+              <h4 class="timeline-title">Técnico en Programación de Software</h4>
               <p class="timeline-org">SENA</p>
-              <p class="timeline-desc">Mantenimiento de equipos, cableado estructurado, electricidad residencial, diseño de Data Centers, fibra óptica, radio enlace y CCTV.</p>
             </div>
           </div>
         </div>
         <div class="col">
-          <span class="titulo">Experiencia Laboral</span>
+          <span class="titulo">Experiencia laboral</span>
           <div class="timeline">
             <div class="timeline-item">
-              <div class="timeline-date">2026</div>
-              <h4 class="timeline-title">Soporte Técnico TI</h4>
-              <p class="timeline-org">EDRU E.I.C.E.</p>
-              <p class="timeline-desc">Soporte técnico en el área de TI. Administración de servidores Windows y Linux, gestión de Active Directory y GPOs, monitoreo con Zabbix, virtualización con XenServer y Docker, y mantenimiento de infraestructura de red.</p>
+              <div class="timeline-date">Febrero 2025 a la fecha</div>
+              <h4 class="timeline-title">Desarrollador Backend y Full Stack</h4>
+              <p class="timeline-org">DFR Tech Solutions, independiente</p>
+              <p class="timeline-desc">Diseño, desarrollo y despliegue de sistemas y sitios web a medida para pymes. Laravel, Node.js y Python con MySQL, MongoDB y Supabase. Automatización con n8n e integraciones por API.</p>
             </div>
             <div class="timeline-item">
-              <div class="timeline-date">2025</div>
-              <h4 class="timeline-title">Contratista TI</h4>
-              <p class="timeline-org">EDRU E.I.C.E.</p>
-              <p class="timeline-desc">Contrato de prestación de servicios en el área de TI. Soporte técnico, administración de Active Directory, mantenimiento de equipos y apoyo en infraestructura de red.</p>
+              <div class="timeline-date">Octubre 2025 a diciembre 2026</div>
+              <h4 class="timeline-title">Técnico de Soporte a la Gestión Tecnológica</h4>
+              <p class="timeline-org">EDRU E.I.C.E., contratista</p>
+              <p class="timeline-desc">Administración de servidores Windows Server y Linux, contenedores Docker y monitoreo con Zabbix. Firewall FortiGate, cifrado BitLocker y verificación diaria de respaldos. Políticas de seguridad de la información y matrices de riesgo (ISO 27001).</p>
             </div>
             <div class="timeline-item">
-              <div class="timeline-date">2023 &mdash; Hoy</div>
-              <h4 class="timeline-title">Desarrollador Web &amp; Automatización IA</h4>
-              <p class="timeline-org">DFR Tech Solutions</p>
-              <p class="timeline-desc">Desarrollo de sistemas web y automatizaciones IA para clientes y productos propios. Sitios WordPress custom, chatbots WhatsApp/Telegram con n8n + OpenAI, SaaS con React y Supabase. Gestión de infraestructura VPS con Docker.</p>
+              <div class="timeline-date">Agosto a septiembre de 2025</div>
+              <h4 class="timeline-title">Técnico de Soporte TI</h4>
+              <p class="timeline-org">Compuelite, asignado a EDRU</p>
+              <p class="timeline-desc">Mesa de ayuda, mantenimiento de equipos y apoyo a la administración de la infraestructura.</p>
             </div>
             <div class="timeline-item">
-              <div class="timeline-date">1 Año</div>
-              <h4 class="timeline-title">Soporte Técnico</h4>
-              <p class="timeline-org">Centro de Diagnóstico Automotor TecniMas</p>
-              <p class="timeline-desc">Soporte técnico encargado de la administración y mantenimiento del área de sistemas. Mesa de ayuda, administración de servidor Windows, configuración de routers y switches.</p>
+              <div class="timeline-date">Julio 2024 a enero 2025</div>
+              <h4 class="timeline-title">Auxiliar de Infraestructura</h4>
+              <p class="timeline-org">Processoft SAS</p>
+              <p class="timeline-desc">Soporte de nivel 1 y 2 a 150 colaboradores en GLPI, con cumplimiento de SLA superior al 95 %. Monitoreo de canales SD-WAN y capacitaciones de ciberseguridad.</p>
             </div>
             <div class="timeline-item">
-              <div class="timeline-date">1 Año</div>
-              <h4 class="timeline-title">Monitor Web</h4>
-              <p class="timeline-org">Administrador</p>
-              <p class="timeline-desc">Monitor web, encargado de supervisar el trabajo de los empleados y administrar y editar sus perfiles web.</p>
+              <div class="timeline-date">Mayo 2023 a julio 2024</div>
+              <h4 class="timeline-title">Soporte TI</h4>
+              <p class="timeline-org">CDA Tecnimas SAS</p>
+              <p class="timeline-desc">Soporte a 6 empresas del grupo: servidores Windows, bases de datos MySQL y respaldos.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">Enero a junio de 2019</div>
+              <h4 class="timeline-title">Técnico en Sistemas</h4>
+              <p class="timeline-org">F&amp;R Innovations SAS</p>
+              <p class="timeline-desc">Edición de páginas web en HTML y CSS, redes y mantenimiento de equipos.</p>
             </div>
           </div>
         </div>
@@ -343,14 +325,14 @@
   <section class="contacto" id="contacto">
     <div class="contenido-seccion">
       <h2 class="titulo-seccion">Contacto</h2>
-      <h3>Ponte en contacto ahora mismo!</h3>
+      <h3>Hablemos</h3>
 
       <div class="fila">
         <div class="col">
           <h2>
             <i class="fa-solid fa-phone"></i> Teléfono
           </h2>
-          <span class="info-contacto"><a href="https://wa.me/573146947099" target="_blank">+57 3146947099</a></span>
+          <span class="info-contacto"><a href="https://wa.me/573171253769" target="_blank" rel="noopener">+57 317 125 3769</a></span>
         </div>
         <div class="col">
           <h2>
@@ -360,9 +342,9 @@
         </div>
         <div class="col">
           <h2>
-            <i class="fa-solid fa-globe"></i> Página Web
+            <i class="fa-brands fa-github"></i> GitHub
           </h2>
-          <span class="info-contacto"><a href="https://maximmxxii.github.io" target="_blank">maximmxxii.github.io</a></span>
+          <span class="info-contacto"><a href="https://github.com/Maximmxxii" target="_blank" rel="noopener">github.com/Maximmxxii</a></span>
         </div>
       </div>
     </div>
