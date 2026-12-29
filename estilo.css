@@ -53,7 +53,8 @@ section {
 /*menu lateral*/
 .inicio .contenido-seccion header nav {
   position: fixed;
-  margin-left: 60px;
+  top: 24px;
+  left: 86px;
   background-color: var(--color-primary);
   padding: 15px;
   border-radius: 10px;
@@ -86,6 +87,10 @@ section {
 
 .inicio .contenido-seccion header .nav-bar {
   position: fixed;
+  /* Explicit corner: without it the button follows the header text alignment. */
+  top: 24px;
+  left: 24px;
+  z-index: 100;
   display: block;
   background-color: var(--color-primary);
   color: inherit;
