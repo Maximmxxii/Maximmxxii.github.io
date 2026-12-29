@@ -83,16 +83,20 @@ section {
 
 /************/
 .inicio .contenido-seccion header .logo {
-  font-weight: 700;
-  font-size: 6.5rem;
-  font-family: "Titillium Web", sans-serif;
-  text-shadow: 0 0 35px var(--color-tertiary);
+  /* Outlined letters: no web font needed, so the mark never falls back. */
+  display: block;
+  width: clamp(130px, 14vw, 170px);
+  height: auto;
+  margin: 24px auto;
 }
 
-.inicio .contenido-seccion header .logo .color {
-  color: var(--color-primary);
-  font-family: "Titillium Web", sans-serif;
-  font-weight: 700;
+.inicio .contenido-seccion header .logo-d {
+  fill: var(--color-tertiary);
+}
+
+.inicio .contenido-seccion header .logo-r {
+  /* Lighter red: the primary one gets lost on the dark photo. */
+  fill: var(--color-primary-light);
 }
 
 .inicio .contenido-seccion header .nav-bar {
